@@ -1,0 +1,90 @@
+[
+  {
+    "id": "partner-001",
+    "name": "PetSafe Vet Clinic",
+    "address": "1234 Main Street, Austin, TX 78701",
+    "city": "Austin",
+    "state": "TX",
+    "type": "veterinary",
+    "phone": "(512) 555-0101",
+    "hours": "Mon-Sat 8am-6pm",
+    "hasScanner": true
+  },
+  {
+    "id": "partner-002",
+    "name": "Happy Tails Animal Hospital",
+    "address": "5678 Oak Avenue, Portland, OR 97201",
+    "city": "Portland",
+    "state": "OR",
+    "type": "veterinary",
+    "phone": "(503) 555-0202",
+    "hours": "Mon-Fri 9am-7pm, Sat 9am-3pm",
+    "hasScanner": true
+  },
+  {
+    "id": "partner-003",
+    "name": "City Paws Pet Store",
+    "address": "910 Elm Street, Denver, CO 80202",
+    "city": "Denver",
+    "state": "CO",
+    "type": "pet_store",
+    "phone": "(303) 555-0303",
+    "hours": "Daily 10am-8pm",
+    "hasScanner": true
+  },
+  {
+    "id": "partner-004",
+    "name": "Lakeside Animal Shelter",
+    "address": "2468 Lake Road, Chicago, IL 60601",
+    "city": "Chicago",
+    "state": "IL",
+    "type": "shelter",
+    "phone": "(312) 555-0404",
+    "hours": "Tue-Sun 10am-5pm",
+    "hasScanner": true
+  },
+  {
+    "id": "partner-005",
+    "name": "Paw Print Veterinary",
+    "address": "1357 Maple Drive, Nashville, TN 37201",
+    "city": "Nashville",
+    "state": "TN",
+    "type": "veterinary",
+    "phone": "(615) 555-0505",
+    "hours": "Mon-Fri 8am-6pm",
+    "hasScanner": true
+  },
+  {
+    "id": "partner-006",
+    "name": "Companion Care Center",
+    "address": "3690 Pine Blvd, Seattle, WA 98101",
+    "city": "Seattle",
+    "state": "WA",
+    "type": "veterinary",
+    "phone": "(206) 555-0606",
+    "hours": "Mon-Sat 8am-7pm",
+    "hasScanner": true
+  },
+  {
+    "id": "partner-007",
+    "name": "FurEver Friends Rescue",
+    "address": "7821 Willow Lane, Miami, FL 33101",
+    "city": "Miami",
+    "state": "FL",
+    "type": "shelter",
+    "phone": "(305) 555-0707",
+    "hours": "Daily 9am-5pm",
+    "hasScanner": true
+  },
+  {
+    "id": "partner-008",
+    "name": "Bark & Beyond Pet Clinic",
+    "address": "4455 Cedar Ave, San Francisco, CA 94102",
+    "city": "San Francisco",
+    "state": "CA",
+    "type": "veterinary",
+    "phone": "(415) 555-0808",
+    "hours": "Mon-Sat 9am-6pm",
+    "hasScanner": true
+  }
+]

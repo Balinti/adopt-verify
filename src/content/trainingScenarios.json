@@ -1,0 +1,668 @@
+[
+  {
+    "id": "ship-001",
+    "category": "shipping-only",
+    "difficulty": "beginner",
+    "text": "Beautiful Golden Retriever puppies ready for new homes! We can ship anywhere in the US for a flat $350 fee. No need to visit -- we handle everything and deliver right to your door!",
+    "correctAnswer": "high",
+    "explanation": "Legitimate breeders and rescues strongly prefer or require in-person meetings. Offering to ship a puppy sight-unseen with no visit option is a major red flag for pet scams.",
+    "flags": ["shipping-only option", "no in-person meeting offered", "flat shipping fee mentioned upfront"]
+  },
+  {
+    "id": "ship-002",
+    "category": "shipping-only",
+    "difficulty": "beginner",
+    "text": "Hi! I saw you're interested in our Frenchie. We're located in another state but don't worry, we use a pet courier service and can have him to you within 48 hours. Just send a $200 deposit to hold him.",
+    "correctAnswer": "high",
+    "explanation": "Combining shipping-only with an upfront deposit request before any verification is a classic pet scam pattern. Legitimate sellers encourage visits or video calls at minimum.",
+    "flags": ["shipping-only option", "deposit requested before meeting", "courier service mentioned", "no video call offered"]
+  },
+  {
+    "id": "ship-003",
+    "category": "shipping-only",
+    "difficulty": "intermediate",
+    "text": "We're a small family breeder in Montana. We do prefer local pickups, but we've worked with licensed USDA pet transport companies for out-of-state families before. Happy to FaceTime with the puppies anytime and we have references from previous adopters.",
+    "correctAnswer": "low",
+    "explanation": "This seller prefers local pickup, offers video calls, mentions USDA-licensed transport, and provides references. These are signs of a legitimate breeder who accommodates distance buyers responsibly.",
+    "flags": ["prefers local pickup", "licensed transport mentioned", "video call offered", "references available"]
+  },
+  {
+    "id": "ship-004",
+    "category": "shipping-only",
+    "difficulty": "intermediate",
+    "text": "Adorable Pomsky puppies! Unfortunately we cannot do in-person visits due to biosecurity protocols, but we'll send you lots of photos and videos. Shipping is included in the $1,800 price. We accept Zelle or CashApp only.",
+    "correctAnswer": "high",
+    "explanation": "Using 'biosecurity' to avoid all in-person visits while only accepting non-reversible payment methods is suspicious. Legitimate breeders with biosecurity concerns still arrange safe meet-and-greet options.",
+    "flags": ["no in-person visit allowed", "excuse for no visits", "non-reversible payment only", "shipping included in price"]
+  },
+  {
+    "id": "ship-005",
+    "category": "shipping-only",
+    "difficulty": "advanced",
+    "text": "Our Labradoodle pups are located at our ranch in rural Texas. We can arrange ground transport through PetSafe Express -- they're bonded and insured. We also welcome farm visits on weekends by appointment. Health guarantee and vet records included.",
+    "correctAnswer": "low",
+    "explanation": "This listing offers both transport and in-person visits, names a specific transport company that can be verified, and includes health guarantees. These are markers of a legitimate operation.",
+    "flags": ["in-person visits available", "named transport company", "health guarantee included", "vet records provided"]
+  },
+  {
+    "id": "ship-006",
+    "category": "shipping-only",
+    "difficulty": "advanced",
+    "text": "I'm relocating for work and need to rehome my 3-year-old Husky ASAP. I've already moved to the new state but left her with a friend. I can have her shipped to you through a pet airline service -- just need you to cover the $400 flight crate and transport fee.",
+    "correctAnswer": "medium",
+    "explanation": "The relocation story is common in scams but also happens legitimately. The request to cover transport costs before meeting the dog raises concern. Ask for the friend's contact info, vet records, and a video call to verify.",
+    "flags": ["relocation story", "pet left with third party", "buyer covers transport cost", "no mention of vet records"]
+  },
+  {
+    "id": "ship-007",
+    "category": "shipping-only",
+    "difficulty": "beginner",
+    "text": "TEACUP YORKIES ready now!! We ship nationwide FREE!! Just pay the $500 adoption fee through PayPal Friends & Family and your puppy arrives in 3-5 business days. DM for pics!",
+    "correctAnswer": "high",
+    "explanation": "Free shipping, PayPal Friends & Family (non-reversible), treating a puppy like a mail-order product, and all-caps urgency are textbook scam indicators.",
+    "flags": ["free shipping offer", "non-reversible payment method", "puppy treated as package", "excessive punctuation and caps"]
+  },
+  {
+    "id": "dep-001",
+    "category": "deposit-pressure",
+    "difficulty": "beginner",
+    "text": "This puppy has 6 other people interested!! I need a $300 non-refundable deposit in the next 2 hours to hold her for you. Venmo only. Once I get it, she's yours!",
+    "correctAnswer": "high",
+    "explanation": "Extreme time pressure combined with a non-refundable deposit demand via non-reversible payment is a hallmark of deposit scams. Legitimate sellers don't pressure buyers into snap financial decisions.",
+    "flags": ["extreme time pressure", "non-refundable deposit", "Venmo only", "claimed competing buyers"]
+  },
+  {
+    "id": "dep-002",
+    "category": "deposit-pressure",
+    "difficulty": "beginner",
+    "text": "Hey, just wanted to let you know I've gotten a lot of messages about the kittens. If you're serious, I do ask for a $50 refundable deposit to schedule a visit, and the rest is due when you pick up. I accept check or cash.",
+    "correctAnswer": "low",
+    "explanation": "A small, refundable deposit to schedule a visit is standard practice. The seller accepts traceable payment, the amount is reasonable, and there is an in-person pickup component.",
+    "flags": ["refundable deposit", "small deposit amount", "in-person pickup required", "accepts traceable payment"]
+  },
+  {
+    "id": "dep-003",
+    "category": "deposit-pressure",
+    "difficulty": "intermediate",
+    "text": "We require a $500 deposit to reserve your Bernese Mountain Dog puppy from our upcoming litter. The deposit is applied toward the total price of $2,500. We provide a signed deposit agreement and the balance is due at pickup at 8 weeks. Our waiting list fills up fast.",
+    "correctAnswer": "low",
+    "explanation": "A deposit toward the total price with a signed agreement and in-person pickup is standard for reputable breeders with waitlists. The deposit amount is proportional to the total price.",
+    "flags": ["deposit applied to total price", "signed agreement provided", "in-person pickup", "proportional deposit amount"]
+  },
+  {
+    "id": "dep-004",
+    "category": "deposit-pressure",
+    "difficulty": "intermediate",
+    "text": "OK so the adoption fee is $250 but I also need $150 for the vet visit, $100 for the microchip, and $75 for the crate. That's $575 total and I need it all upfront before you can meet her. Wire transfer preferred.",
+    "correctAnswer": "high",
+    "explanation": "Stacking multiple fees on top of the adoption fee, requiring full payment before any meeting, and preferring wire transfer are strong scam indicators. Legitimate rescues have a single transparent adoption fee.",
+    "flags": ["stacked fees", "full payment before meeting", "wire transfer preferred", "itemized extras beyond adoption fee"]
+  },
+  {
+    "id": "dep-005",
+    "category": "deposit-pressure",
+    "difficulty": "advanced",
+    "text": "Thanks for your interest in our Cavalier King Charles Spaniel litter! We do require a $350 non-refundable deposit to join our waitlist -- this reserves your pick position. We've been breeding for 12 years and you can see reviews on our website and AKC marketplace listing. Balance is due at pickup.",
+    "correctAnswer": "low",
+    "explanation": "While the deposit is non-refundable, this is common for established breeders with long waitlists. The presence of a long breeding history, external reviews, and an AKC listing that can be verified reduces risk.",
+    "flags": ["non-refundable but standard for breeders", "established breeding history", "verifiable reviews", "AKC listing", "balance at pickup"]
+  },
+  {
+    "id": "dep-006",
+    "category": "deposit-pressure",
+    "difficulty": "advanced",
+    "text": "I know we just started texting 10 minutes ago but I really need to know if you want this puppy. I have someone coming at 5pm to get him. If you can send me $200 on Zelle right now I'll cancel on them. He's a purebred Shiba Inu for only $400.",
+    "correctAnswer": "high",
+    "explanation": "Extreme urgency in a brand-new conversation, pressure to send money immediately via non-reversible payment, and using a competing buyer as leverage are classic pressure tactics used in scams.",
+    "flags": ["immediate payment pressure", "competing buyer leverage", "Zelle payment", "extremely fast timeline", "below-market price for purebred"]
+  },
+  {
+    "id": "dep-007",
+    "category": "deposit-pressure",
+    "difficulty": "intermediate",
+    "text": "Hi! The rescue asks for a $75 application fee to process your adoption request. This covers the background check and home visit. If you're not approved, the fee is refunded. You can pay on our website through our secure portal.",
+    "correctAnswer": "low",
+    "explanation": "A modest, refundable application fee through a secure website portal is standard for many legitimate rescues that conduct background checks and home visits.",
+    "flags": ["modest application fee", "refundable if not approved", "secure website payment", "background check process"]
+  },
+  {
+    "id": "fake-001",
+    "category": "fake-rescue",
+    "difficulty": "beginner",
+    "text": "Save a life today! Our rescue has dozens of puppies available right now -- Labs, Goldens, Huskies, French Bulldogs, all purebred and under 6 months. Adoption fee is just $150 for any breed. We're a nonprofit so please donate generously!",
+    "correctAnswer": "high",
+    "explanation": "Legitimate rescues rarely have a large selection of popular purebred puppies simultaneously. The low flat fee regardless of breed and pressure to donate are red flags. Real rescues have varied, mostly mixed-breed animals.",
+    "flags": ["too many popular purebreds available", "suspiciously low uniform pricing", "donation pressure", "unlikely inventory for a rescue"]
+  },
+  {
+    "id": "fake-002",
+    "category": "fake-rescue",
+    "difficulty": "intermediate",
+    "text": "We're a newly formed rescue operating out of our home. We don't have a physical shelter yet, but we foster all our animals. Currently we have 8 puppies from a recent seizure case. We're working with the county on our 501(c)(3) status. Adoption fee is $300 and includes spay/neuter and first vaccines.",
+    "correctAnswer": "medium",
+    "explanation": "Many legitimate rescues start small and foster-based. However, not yet having nonprofit status and operating informally warrants verification. Ask for vet references, the county case number, and check their social media history.",
+    "flags": ["no physical shelter", "pending nonprofit status", "foster-based rescue", "reasonable adoption fee", "includes medical care"]
+  },
+  {
+    "id": "fake-003",
+    "category": "fake-rescue",
+    "difficulty": "beginner",
+    "text": "Blessings! Our ministry rescue is saving puppies from overseas. For a love offering of $600, you can adopt one of these precious souls. We handle all international transport. God has called us to this work. Send payment via gift cards or cryptocurrency.",
+    "correctAnswer": "high",
+    "explanation": "Religious emotional manipulation, overseas animals with included transport, and requesting gift cards or cryptocurrency are extreme red flags. Gift card payment is virtually never used by legitimate organizations.",
+    "flags": ["emotional/religious manipulation", "international transport included", "gift card or crypto payment", "vague organization structure"]
+  },
+  {
+    "id": "fake-004",
+    "category": "fake-rescue",
+    "difficulty": "advanced",
+    "text": "Our rescue partners with shelters across three counties to pull at-risk dogs. We're a registered 501(c)(3) -- you can look us up on GuideStar. Adoption fees range from $250-$450 depending on age and medical needs. All animals are vet-checked, spayed/neutered, and microchipped. We require a home visit and vet reference.",
+    "correctAnswer": "low",
+    "explanation": "Verifiable 501(c)(3) status, variable pricing based on actual costs, full vetting, and a thorough adoption process with home visits and references are all strong indicators of a legitimate rescue.",
+    "flags": ["verifiable nonprofit status", "variable pricing by need", "full vetting included", "home visit required", "vet reference required"]
+  },
+  {
+    "id": "fake-005",
+    "category": "fake-rescue",
+    "difficulty": "intermediate",
+    "text": "Help us help them! Rescue kittens available -- we just got a litter of 6 from a hoarding case. Our foster mom has been bottle-feeding them around the clock. They'll be ready at 10 weeks with first shots and deworming. $175 adoption fee. Applications on our website.",
+    "correctAnswer": "low",
+    "explanation": "The specific backstory, age-appropriate release timeline, foster care details, included medical care, and formal application process are consistent with legitimate rescue operations.",
+    "flags": ["specific rescue backstory", "age-appropriate release", "foster care details", "included medical care", "formal application process"]
+  },
+  {
+    "id": "fake-006",
+    "category": "fake-rescue",
+    "difficulty": "advanced",
+    "text": "We rescue dogs from the meat trade in Asia. Each dog costs us about $1,200 to save, transport, and rehabilitate. We ask a $900 adoption fee which helps offset costs. We've been featured on local news. All dogs come with full vet records from our partner clinic stateside.",
+    "correctAnswer": "medium",
+    "explanation": "International rescue operations do exist and are sometimes legitimate, but they are also commonly used as scam fronts. The high cost can be justified but should be verified. Check the news features, clinic partnership, and nonprofit status independently.",
+    "flags": ["international rescue claim", "high adoption fee", "media coverage claimed", "stateside vet partner", "verifiable claims to check"]
+  },
+  {
+    "id": "fake-007",
+    "category": "fake-rescue",
+    "difficulty": "beginner",
+    "text": "RESCUE PUPPIES NEED HOMES ASAP!! We have Doodles, Frenchies, and Mini Aussies. First come first served, no application needed! Just send your payment and we'll arrange delivery. We're totally legit, check our Facebook page (created 2 weeks ago).",
+    "correctAnswer": "high",
+    "explanation": "No application process, delivery-only, popular designer breeds at a rescue, and a brand-new social media page are all major red flags. Legitimate rescues have established online presences and thorough screening processes.",
+    "flags": ["no application process", "delivery only", "designer breeds at rescue", "brand-new social media", "first come first served"]
+  },
+  {
+    "id": "urg-001",
+    "category": "urgency-scripts",
+    "difficulty": "beginner",
+    "text": "MUST REHOME TODAY!! Moving out at 5pm and landlord says the dog goes or I get evicted. She's a 2-year-old Pit mix, super sweet. Free to good home but you have to come get her RIGHT NOW. No time for questions.",
+    "correctAnswer": "medium",
+    "explanation": "While genuine emergency rehoming does happen, the extreme urgency, refusal to answer questions, and free offer can be a setup for adoption fees that appear later or bait-and-switch situations. Proceed with caution and ask basic health questions.",
+    "flags": ["extreme urgency", "no time for questions", "free animal", "moving deadline story"]
+  },
+  {
+    "id": "urg-002",
+    "category": "urgency-scripts",
+    "difficulty": "intermediate",
+    "text": "I'm heartbroken but I have to find a home for my cat within the week. I just got diagnosed with a severe allergy and my doctor says she has to go. She's 5, spayed, up to date on shots. I'd love to meet you first and make sure it's a good fit. Small rehoming fee of $50 to ensure she goes to someone serious.",
+    "correctAnswer": "low",
+    "explanation": "A reasonable timeline (one week, not one hour), willingness to meet, specific medical reason, and a small rehoming fee to deter flippers are consistent with genuine rehoming situations.",
+    "flags": ["reasonable timeline", "specific medical reason", "willing to meet", "small rehoming fee", "pet details provided"]
+  },
+  {
+    "id": "urg-003",
+    "category": "urgency-scripts",
+    "difficulty": "beginner",
+    "text": "My grandmother just passed and we found 3 purebred Persian kittens in her estate. None of us can keep them. We need them gone by Friday or they go to the shelter. $100 each, no negotiation, Venmo only, we can meet at a gas station.",
+    "correctAnswer": "high",
+    "explanation": "The deceased relative story is an extremely common scam script. Combined with popular purebreds, Venmo-only payment, and a public but impersonal meeting spot, this has multiple scam hallmarks.",
+    "flags": ["deceased relative story", "purebred animals", "Venmo only", "impersonal meeting location", "hard deadline"]
+  },
+  {
+    "id": "urg-004",
+    "category": "urgency-scripts",
+    "difficulty": "intermediate",
+    "text": "Urgent: Our foster home is at capacity and we need to place 4 kittens this weekend or we may have to return them to the overcrowded shelter. They're 12 weeks old, fully vetted, and ready. $200 adoption fee includes everything. Please fill out our adoption form online.",
+    "correctAnswer": "low",
+    "explanation": "Foster capacity issues are a real and common problem. The urgency is context-appropriate, the kittens are properly aged and vetted, and there is still a formal adoption process in place.",
+    "flags": ["legitimate foster capacity concern", "properly aged animals", "fully vetted", "formal adoption process", "reasonable fee"]
+  },
+  {
+    "id": "urg-005",
+    "category": "urgency-scripts",
+    "difficulty": "advanced",
+    "text": "Hey, I know this is sudden but I'm deploying overseas in 72 hours and my dog sitter just fell through. He's a 4-year-old German Shepherd, trained, great with kids. I'm desperate -- I can't take him to a shelter. I just need someone who'll love him. Can we meet tomorrow at my base?",
+    "correctAnswer": "medium",
+    "explanation": "Military deployment is both a real scenario and a commonly exploited scam narrative. Meeting at a military base adds some legitimacy, but deployment scams are very common. Verify military status and ask for vet records.",
+    "flags": ["military deployment story", "short timeline", "offers to meet at base", "emotional appeal", "no mention of fee"]
+  },
+  {
+    "id": "urg-006",
+    "category": "urgency-scripts",
+    "difficulty": "advanced",
+    "text": "Time sensitive -- we're a rescue pulling dogs from a high-kill shelter tomorrow morning. We have space for 5 but there are 8 on the euthanasia list. If you can commit to fostering or adopting by tonight, we can save more lives. Full vet care provided, no fee for fosters.",
+    "correctAnswer": "low",
+    "explanation": "Shelter pull urgency is a real and time-critical situation in rescue. The organization offers fostering (not just paid adoption), provides vet care, and the timeline aligns with actual shelter operations.",
+    "flags": ["real shelter pull scenario", "foster option offered", "vet care included", "no fee for fostering", "specific and verifiable timeline"]
+  },
+  {
+    "id": "urg-007",
+    "category": "urgency-scripts",
+    "difficulty": "intermediate",
+    "text": "LAST CHANCE -- if nobody claims this puppy in the next 4 hours he's going to the pound. I found him wandering the street and I can't keep him. He looks like a Beagle mix, maybe 4 months old. FREE. Come get him before animal control does.",
+    "correctAnswer": "medium",
+    "explanation": "Found strays are a real situation but the extreme 4-hour deadline feels manufactured. A genuinely found stray should be reported to animal control anyway. This could be legitimate but could also be a bait to get you to a location. Ask for a photo and suggest meeting at a vet clinic.",
+    "flags": ["extreme time pressure", "found stray story", "free animal", "animal control threat", "no verification offered"]
+  },
+  {
+    "id": "loc-001",
+    "category": "inconsistent-location",
+    "difficulty": "beginner",
+    "text": "Local pickup only in Chicago! Oh wait, I actually just moved to Houston last week. But my friend in Denver still has the puppy. You can pick up from him or we can ship from there. Where are you located?",
+    "correctAnswer": "high",
+    "explanation": "Multiple shifting locations within a single conversation is a glaring red flag. The puppy's location changing from Chicago to Houston to Denver suggests the seller is making things up or running a scam from a different location entirely.",
+    "flags": ["multiple location changes", "third-party handoff", "shipping offer as fallback", "confused narrative"]
+  },
+  {
+    "id": "loc-002",
+    "category": "inconsistent-location",
+    "difficulty": "intermediate",
+    "text": "I'm listing this from my account in Florida but the kittens are actually at my sister's place in Ohio. She's fostering them for me while I look for homes. I can give you her number and you can arrange a visit directly with her.",
+    "correctAnswer": "medium",
+    "explanation": "Having someone else manage the animal in a different state is plausible but requires verification. The willingness to provide direct contact is a good sign, but confirm the sister's identity and see the kittens via video first.",
+    "flags": ["different state from listing", "third-party caretaker", "direct contact offered", "family arrangement claim"]
+  },
+  {
+    "id": "loc-003",
+    "category": "inconsistent-location",
+    "difficulty": "beginner",
+    "text": "Listing says Portland but when I asked to meet, they said the puppies are at their 'breeding facility' 3 hours away and they can only do a parking lot meetup halfway. Phone number has a 212 (NYC) area code.",
+    "correctAnswer": "high",
+    "explanation": "A listing location that doesn't match the actual location, an out-of-state phone number, a remote 'facility' that can't be visited, and a parking lot meeting are all inconsistencies that suggest a scam.",
+    "flags": ["listing location mismatch", "out-of-state phone number", "remote facility claim", "parking lot meeting", "no home or facility visit"]
+  },
+  {
+    "id": "loc-004",
+    "category": "inconsistent-location",
+    "difficulty": "intermediate",
+    "text": "We're a small cattery in Maine. We also have a guardian home program in Vermont and New Hampshire, so some of our cats are in those states. Happy to arrange visits at the specific guardian home where your kitten is located. All locations are on our website with photos.",
+    "correctAnswer": "low",
+    "explanation": "Guardian home programs are a legitimate practice in responsible breeding where cats live in family homes. Multiple locations with transparency, website documentation, and arranged visits indicate legitimacy.",
+    "flags": ["guardian home program explained", "transparent about locations", "website with details", "visits arranged at specific locations"]
+  },
+  {
+    "id": "loc-005",
+    "category": "inconsistent-location",
+    "difficulty": "advanced",
+    "text": "Hey I posted the ad in the LA section because that's where most buyers are, but I'm actually in Bakersfield (about 2 hours away). I can meet you halfway in Valencia or you're welcome to come see the pups at my home. Sorry for any confusion!",
+    "correctAnswer": "low",
+    "explanation": "Posting in a larger metro area for visibility is common and understandable. The seller is upfront about the real location, offers to meet halfway or at their home, and apologizes for any confusion -- all signs of a genuine seller.",
+    "flags": ["posted in larger metro for visibility", "transparent about real location", "home visit offered", "halfway meetup offered", "upfront about discrepancy"]
+  },
+  {
+    "id": "loc-006",
+    "category": "inconsistent-location",
+    "difficulty": "advanced",
+    "text": "The ad says Seattle but when I video-called, the background was clearly a tropical location with palm trees. The seller said they're 'temporarily visiting family in Puerto Rico' but the dog is with a caretaker in Seattle. They couldn't provide the caretaker's contact info.",
+    "correctAnswer": "high",
+    "explanation": "Visual inconsistencies during video calls combined with refusal to provide the local caretaker's information are serious red flags. If the dog is truly in Seattle, the caretaker should be the primary contact.",
+    "flags": ["video call location mismatch", "tropical background inconsistency", "no caretaker contact provided", "seller not with the animal"]
+  },
+  {
+    "id": "loc-007",
+    "category": "inconsistent-location",
+    "difficulty": "intermediate",
+    "text": "I'm a traveling nurse currently in Phoenix but my permanent home is in Nashville where my dog had puppies. My mom is caring for them. Here's her contact info and I can also FaceTime you to show the pups. Mom handles all the visits and she's got the vet records too.",
+    "correctAnswer": "low",
+    "explanation": "The different location has a clear, verifiable explanation. Providing the caretaker's contact, offering video calls, and having vet records available through the on-site person are all positive indicators.",
+    "flags": ["clear reason for different location", "caretaker contact provided", "video call offered", "vet records available", "verifiable profession"]
+  },
+  {
+    "id": "pay-001",
+    "category": "payment-off-platform",
+    "difficulty": "beginner",
+    "text": "I know the adoption site has a payment system but it charges fees. Just send me $500 on Zelle directly and we'll skip the middleman. It's better for both of us -- you save on fees too!",
+    "correctAnswer": "high",
+    "explanation": "Diverting payment away from platform protections removes your ability to dispute charges or get a refund. Platform fees exist partly to fund buyer protection programs.",
+    "flags": ["avoiding platform payment system", "Zelle direct payment", "fee avoidance justification", "no buyer protection"]
+  },
+  {
+    "id": "pay-002",
+    "category": "payment-off-platform",
+    "difficulty": "beginner",
+    "text": "Our rescue processes all adoption payments through our secure website using Stripe. You'll receive a receipt and our standard adoption contract via email. We also accept checks at in-person pickup if you prefer.",
+    "correctAnswer": "low",
+    "explanation": "Using a well-known payment processor (Stripe), providing receipts and contracts, and offering in-person check payment are all indicators of a legitimate, organized rescue operation.",
+    "flags": ["secure payment processor", "receipt provided", "adoption contract included", "alternative in-person payment option"]
+  },
+  {
+    "id": "pay-003",
+    "category": "payment-off-platform",
+    "difficulty": "intermediate",
+    "text": "Can you send payment through Apple Pay or buy a Walmart gift card? My bank account is having issues right now so I can't accept normal payments. I promise the puppy is real -- I can send you more pictures.",
+    "correctAnswer": "high",
+    "explanation": "Requesting gift cards is an enormous red flag used in virtually all types of scams, not just pet scams. The excuse about bank issues is a common script. More pictures prove nothing about legitimacy.",
+    "flags": ["gift card payment requested", "bank issues excuse", "non-reversible payment", "pictures as proof of legitimacy"]
+  },
+  {
+    "id": "pay-004",
+    "category": "payment-off-platform",
+    "difficulty": "intermediate",
+    "text": "We accept cash or check at pickup. For deposits, we use PayPal Goods & Services so you have buyer protection. We'll also sign a bill of sale with our kennel information, health guarantee terms, and your contact info.",
+    "correctAnswer": "low",
+    "explanation": "PayPal Goods & Services (not Friends & Family) includes buyer protection. Cash or check at pickup, a signed bill of sale, and a health guarantee are all professional and buyer-friendly practices.",
+    "flags": ["PayPal Goods & Services", "buyer protection available", "cash at pickup option", "signed bill of sale", "health guarantee"]
+  },
+  {
+    "id": "pay-005",
+    "category": "payment-off-platform",
+    "difficulty": "advanced",
+    "text": "I'd prefer Bitcoin or USDT for the adoption fee because I'm trying to go cashless and it's faster. If that doesn't work, I can also take Western Union. The puppy is $700 and I can ship tomorrow.",
+    "correctAnswer": "high",
+    "explanation": "Cryptocurrency and Western Union are completely untraceable and non-reversible payment methods. No legitimate pet seller has a reason to prefer these. Combined with next-day shipping, this is almost certainly a scam.",
+    "flags": ["cryptocurrency payment", "Western Union", "untraceable payment methods", "shipping offered", "no legitimate reason for payment choice"]
+  },
+  {
+    "id": "pay-006",
+    "category": "payment-off-platform",
+    "difficulty": "advanced",
+    "text": "Alright, so the adoption fee is $350 through the rescue's website. But honestly, if you just want to Venmo me directly, I'll do $275 since the rescue takes a cut. I volunteer there so it's basically the same thing. Don't tell them though lol.",
+    "correctAnswer": "high",
+    "explanation": "A volunteer diverting payment away from the rescue organization is either a scam or fraud against the rescue. Either way, this is not a legitimate transaction. Payments should go through the official organization.",
+    "flags": ["diverting payment from organization", "discount for bypassing official channels", "secrecy requested", "volunteer claiming authority to sell"]
+  },
+  {
+    "id": "pay-007",
+    "category": "payment-off-platform",
+    "difficulty": "intermediate",
+    "text": "We use Adopt-a-Pet's messaging and Petfinder for listings, but our adoption contracts and payments are handled in person at our shelter during business hours. We're open Tuesday through Saturday, 11am to 5pm. Come meet the animals!",
+    "correctAnswer": "low",
+    "explanation": "Using legitimate listing platforms for visibility while handling transactions in person at a physical shelter during set business hours is exactly how legitimate shelters operate.",
+    "flags": ["legitimate listing platforms", "in-person transactions", "physical shelter", "set business hours"]
+  },
+  {
+    "id": "cheap-001",
+    "category": "too-cheap-purebred",
+    "difficulty": "beginner",
+    "text": "AKC registered French Bulldog puppies, $500 each! Champion bloodlines, full breeding rights included. Both parents health tested. Limited time pricing!",
+    "correctAnswer": "high",
+    "explanation": "French Bulldogs from champion bloodlines with breeding rights typically cost $3,000-$8,000+. A $500 price point is unrealistically low and 'limited time pricing' adds artificial urgency. This is almost certainly a scam or puppy mill.",
+    "flags": ["price far below market value", "champion bloodline claims at low price", "breeding rights included at low price", "limited time pricing urgency"]
+  },
+  {
+    "id": "cheap-002",
+    "category": "too-cheap-purebred",
+    "difficulty": "beginner",
+    "text": "Purebred English Bulldog pups, only $300!! These guys usually go for $3,000+ but we just want them in good homes. First come first served, going fast!!",
+    "correctAnswer": "high",
+    "explanation": "Acknowledging the normal market price while offering 90% off is a classic scam tactic. If someone has $3,000 dogs, they don't sell them for $300. The urgency language reinforces the scam pattern.",
+    "flags": ["90% below market value", "acknowledges real price is higher", "unrealistic altruism claim", "urgency language"]
+  },
+  {
+    "id": "cheap-003",
+    "category": "too-cheap-purebred",
+    "difficulty": "intermediate",
+    "text": "Mini Goldendoodle puppies from our family dogs. Mom is our Golden Retriever and dad is our Miniature Poodle. We're not professional breeders, just a one-time litter. Asking $800 each. Vet checked with first round of shots. Ready for pickup at 8 weeks.",
+    "correctAnswer": "low",
+    "explanation": "While $800 is below typical Goldendoodle prices, a family with pet dogs having a one-time litter often charges less than professional breeders. Vet care, proper timing, and in-person pickup are good signs.",
+    "flags": ["family litter explanation for lower price", "vet checked", "vaccinated", "appropriate pickup age", "in-person pickup"]
+  },
+  {
+    "id": "cheap-004",
+    "category": "too-cheap-purebred",
+    "difficulty": "intermediate",
+    "text": "Registered Maine Coon kittens, $200 each. These cats normally go for $1,500+. Seller says they're retiring from breeding and just wants to clear out the last litter quickly.",
+    "correctAnswer": "high",
+    "explanation": "Even a retiring breeder wouldn't sell $1,500+ cats for $200. Breeding cats retain their value, and retiring breeders typically have waitlists or fellow breeders who would take their last kittens at fair prices.",
+    "flags": ["price far below market value", "retiring breeder excuse", "clearing out language", "unrealistic price reduction"]
+  },
+  {
+    "id": "cheap-005",
+    "category": "too-cheap-purebred",
+    "difficulty": "advanced",
+    "text": "Our Siberian Husky puppies are priced at $1,500. We're on the higher end for our area but we do OFA hip/elbow testing, CERF eye exams, and full genetic panels on both parents. Puppies come with a 3-year health guarantee, microchip, age-appropriate vaccines, and a starter puppy kit. We require a spay/neuter contract.",
+    "correctAnswer": "low",
+    "explanation": "This is appropriately priced with extensive health testing, which is expensive. The comprehensive health guarantee, genetic testing, and spay/neuter contract indicate a responsible breeder investing in quality breeding practices.",
+    "flags": ["appropriate pricing with justification", "extensive health testing", "genetic panels", "health guarantee", "spay/neuter contract", "responsible breeding practices"]
+  },
+  {
+    "id": "cheap-006",
+    "category": "too-cheap-purebred",
+    "difficulty": "advanced",
+    "text": "I have a 4-year-old purebred Ragdoll cat. Paid $1,200 for her as a kitten. Life circumstances changed and I need to rehome her. Asking $150 rehoming fee. She's spayed, up to date on vaccines, indoor only. I want to meet any potential adopter and see where she'll live.",
+    "correctAnswer": "low",
+    "explanation": "Rehoming an adult cat at a fraction of the original purchase price is normal and expected. The low fee deters unserious inquiries, and the desire to vet the adopter shows genuine care for the animal's welfare.",
+    "flags": ["adult rehoming explains lower price", "original purchase price mentioned", "reasonable rehoming fee", "wants to vet adopter", "full medical history"]
+  },
+  {
+    "id": "cheap-007",
+    "category": "too-cheap-purebred",
+    "difficulty": "intermediate",
+    "text": "CAVAPOO PUPPIES $350!! We have 10 available right now and more litters coming every month! All colors available. No health testing but they look healthy! Cash only.",
+    "correctAnswer": "high",
+    "explanation": "Below-market pricing, large number of puppies, continuous litters, no health testing, and cash-only suggest a puppy mill operation. Responsible breeders have limited litters and invest in health testing.",
+    "flags": ["below market price", "large inventory", "continuous litters", "no health testing", "cash only", "puppy mill indicators"]
+  },
+  {
+    "id": "stolen-001",
+    "category": "stolen-photos",
+    "difficulty": "beginner",
+    "text": "Look at this adorable Corgi puppy! The listing has professional studio photos with a watermark from a photography company in another country. When asked for a current photo with today's newspaper, the seller says their phone camera is broken.",
+    "correctAnswer": "high",
+    "explanation": "Professional photos with foreign watermarks that don't match the seller, combined with inability to provide a simple verification photo, strongly indicate stolen images being used in a scam listing.",
+    "flags": ["professional photos with watermarks", "foreign watermark", "refuses verification photo", "broken camera excuse"]
+  },
+  {
+    "id": "stolen-002",
+    "category": "stolen-photos",
+    "difficulty": "intermediate",
+    "text": "The listing shows beautiful Samoyed puppies. A reverse image search reveals the same photos on a breeder's website in Finland, an Australian pet blog, and three other Craigslist ads in different US cities with different prices.",
+    "correctAnswer": "high",
+    "explanation": "Photos appearing across multiple countries and listings with varying prices are definitively stolen. This is one of the most reliable ways to confirm a pet scam. Always reverse image search pet listing photos.",
+    "flags": ["photos found on multiple sites", "international image sources", "same photos different prices", "multiple listings different cities"]
+  },
+  {
+    "id": "stolen-003",
+    "category": "stolen-photos",
+    "difficulty": "intermediate",
+    "text": "I asked the seller for more photos and they sent ones that all appear to be from different locations, lighting conditions, and backgrounds. One puppy photo shows snow outside the window but the listing is from Miami and it's July.",
+    "correctAnswer": "high",
+    "explanation": "Inconsistent backgrounds, lighting, and seasonal mismatches between photos and claimed location indicate the images were collected from various sources rather than taken by the actual owner.",
+    "flags": ["inconsistent photo backgrounds", "seasonal mismatch", "different lighting conditions", "location inconsistency in photos"]
+  },
+  {
+    "id": "stolen-004",
+    "category": "stolen-photos",
+    "difficulty": "advanced",
+    "text": "The breeder sent me 12 photos of the litter including candid shots of puppies playing in their yard, a photo of the mom nursing, and a whiteboard with my name and today's date next to the puppies. They also sent a video walkthrough of their setup.",
+    "correctAnswer": "low",
+    "explanation": "Personalized verification photos (name + date with the actual animals), candid unstaged shots, nursing mother, and video evidence are very difficult to fake and indicate a legitimate seller.",
+    "flags": ["personalized verification photo", "candid shots", "mother with puppies", "video evidence", "name and date verification"]
+  },
+  {
+    "id": "stolen-005",
+    "category": "stolen-photos",
+    "difficulty": "beginner",
+    "text": "Super cute kittens available! The ad has only one photo that looks like a screenshot from Instagram with the UI elements cropped out. When you ask for more photos, they keep sending the same one from different angles -- but it's clearly the same single image just zoomed and cropped differently.",
+    "correctAnswer": "high",
+    "explanation": "A single cropped social media screenshot being reused through zoom and crop variations is a telltale sign of stolen photos. Real sellers have multiple genuine photos from different angles and moments.",
+    "flags": ["single source photo", "social media screenshot", "cropped UI elements", "same image manipulated", "refuses additional photos"]
+  },
+  {
+    "id": "stolen-006",
+    "category": "stolen-photos",
+    "difficulty": "advanced",
+    "text": "The breeder's website has a gallery of their dogs and puppies. The EXIF data on the photos shows a consistent camera model and date range over the past few years. Their social media has regular updates showing the same dogs aging over time with consistent backgrounds.",
+    "correctAnswer": "low",
+    "explanation": "Consistent EXIF data, a history of photos showing dogs aging naturally over time, and a long-standing social media presence with the same backgrounds are very strong indicators of authenticity that scammers cannot easily replicate.",
+    "flags": ["consistent EXIF data", "longitudinal photo history", "dogs aging naturally in photos", "consistent backgrounds over time"]
+  },
+  {
+    "id": "stolen-007",
+    "category": "stolen-photos",
+    "difficulty": "intermediate",
+    "text": "The Dachshund puppy photos are adorable but they all have a slight blur and seem to be photographed off a computer monitor. One photo has a faint reflection of a person holding a phone visible in the puppy's eyes. The seller gets defensive when you mention this.",
+    "correctAnswer": "high",
+    "explanation": "Photos taken of a screen (showing screen texture, blur, and reflections) are a crude method of stealing images while trying to avoid reverse image search detection. Defensiveness about this observation confirms suspicious intent.",
+    "flags": ["photos of a screen", "visible screen artifacts", "reflection in photo", "defensive when questioned"]
+  },
+  {
+    "id": "legit-001",
+    "category": "legitimate",
+    "difficulty": "beginner",
+    "text": "We're the county animal shelter. Adoption fees are $75 for cats and $125 for dogs, which includes spay/neuter, microchip, and first vaccines. Come visit during our open hours: Mon-Sat 10am-6pm. We're located at 450 Oak Street. Photo ID required to adopt.",
+    "correctAnswer": "low",
+    "explanation": "A county shelter with a physical address, set hours, standard pricing that covers medical care, and ID requirements is about as legitimate as it gets in pet adoption.",
+    "flags": ["government shelter", "physical address", "set business hours", "standard inclusive fees", "ID required"]
+  },
+  {
+    "id": "legit-002",
+    "category": "legitimate",
+    "difficulty": "beginner",
+    "text": "Our rescue has been serving the community for 15 years. All animals are fostered in homes until adopted. We require a written application, personal references, vet reference if you have current pets, and a phone interview. Adoption fees range from $150-$400 depending on age and medical needs.",
+    "correctAnswer": "low",
+    "explanation": "A long-established rescue with thorough screening, foster-based care, reference requirements, and variable fees based on actual costs demonstrates a legitimate, well-run operation.",
+    "flags": ["long-established organization", "thorough screening process", "foster-based care", "references required", "variable fees by need"]
+  },
+  {
+    "id": "legit-003",
+    "category": "legitimate",
+    "difficulty": "intermediate",
+    "text": "We're a small hobby breeder of Pembroke Welsh Corgis. We have 1-2 litters per year, are AKC Breeders of Merit, and all our dogs are OFA health tested. Current waitlist is about 8 months. Puppies are $2,800 with limited AKC registration. We require a signed contract with spay/neuter, return-to-breeder, and no-rehoming clauses.",
+    "correctAnswer": "low",
+    "explanation": "Limited litters, AKC Breeder of Merit status (verifiable), extensive health testing, long waitlists, appropriate pricing, and a comprehensive contract with protective clauses all indicate a responsible, legitimate breeder.",
+    "flags": ["limited litters per year", "AKC Breeder of Merit", "health testing", "long waitlist", "comprehensive contract", "return-to-breeder clause"]
+  },
+  {
+    "id": "legit-004",
+    "category": "legitimate",
+    "difficulty": "beginner",
+    "text": "Found these kittens under my porch about 4 weeks ago. Got them checked at the vet, they're about 8 weeks old now, healthy, first deworming done. Free to good homes but I want to meet you and I'll ask some questions about your living situation. I have 4 available.",
+    "correctAnswer": "low",
+    "explanation": "A found-kitten scenario with vet care, appropriate age, free with screening questions, and an in-person meeting requirement is a genuine, caring rehoming situation.",
+    "flags": ["vet checked", "appropriate age for adoption", "free with screening", "in-person meeting required"]
+  },
+  {
+    "id": "legit-005",
+    "category": "legitimate",
+    "difficulty": "intermediate",
+    "text": "Hi, I'm rehoming my 7-year-old tabby cat. I recently had a baby and unfortunately my cat is very stressed and not adjusting well. My vet agrees it's in her best interest to find a quieter home. She's spayed, microchipped, and I'll provide all her supplies. $25 rehoming fee. I'd love to do a trial period to make sure she adjusts to your home.",
+    "correctAnswer": "low",
+    "explanation": "A specific, believable reason backed by a vet recommendation, complete medical history, willingness to provide supplies, a nominal fee, and offering a trial period all demonstrate genuine care for the animal.",
+    "flags": ["specific rehoming reason", "vet recommendation mentioned", "complete medical history", "supplies included", "trial period offered"]
+  },
+  {
+    "id": "legit-006",
+    "category": "legitimate",
+    "difficulty": "intermediate",
+    "text": "PetSmart Charities adoption event this Saturday! Local rescues will have dogs and cats available. All animals are spayed/neutered, vaccinated, and microchipped. Fees range from $50-$300. Meet the animals, talk to foster families, and go home with your new best friend! Hosted at PetSmart, 1200 Main Street.",
+    "correctAnswer": "low",
+    "explanation": "Corporate-sponsored adoption events at known retail locations featuring vetted rescue partners are well-established and legitimate adoption venues.",
+    "flags": ["corporate-sponsored event", "known retail location", "multiple rescue partners", "fully vetted animals", "in-person event"]
+  },
+  {
+    "id": "legit-007",
+    "category": "legitimate",
+    "difficulty": "advanced",
+    "text": "I breed Bengal cats and my prices start at $1,800 for pet quality and $3,000+ for show quality. I know that seems like a lot, but I do TICA registration, full genetic screening for PK-Def and PRA-b, annual cardiac screenings, and kitten socialization from birth. I keep a blog documenting each litter's journey. Kittens go home at 14 weeks minimum.",
+    "correctAnswer": "low",
+    "explanation": "Transparent pricing with justification, breed-specific health testing, registry membership, extended socialization period, and documented litter progress are hallmarks of an ethical, knowledgeable breeder.",
+    "flags": ["transparent pricing", "breed-specific health testing", "TICA registration", "extended socialization", "documented litter progress", "14-week minimum"]
+  },
+  {
+    "id": "legit-008",
+    "category": "legitimate",
+    "difficulty": "beginner",
+    "text": "Hi there! We're a foster-based rescue. Here's the process: fill out an application on our website, we'll call your vet and personal references, then schedule a meet-and-greet with the dog you're interested in. If it's a match, we do a home check and finalize the adoption. The whole process takes about 1-2 weeks.",
+    "correctAnswer": "low",
+    "explanation": "A structured, multi-step adoption process with reference checks, meet-and-greets, and home visits that takes an appropriate amount of time is the gold standard for legitimate rescue organizations.",
+    "flags": ["structured multi-step process", "reference checks", "meet-and-greet", "home check", "appropriate timeline"]
+  },
+  {
+    "id": "legit-009",
+    "category": "legitimate",
+    "difficulty": "intermediate",
+    "text": "I've had my Boxer for 9 years and I've been diagnosed with a condition that limits my mobility. He needs more exercise than I can give him. My vet and my family agree this is best for him. I'm asking $100 rehoming fee and I'd like to stay in touch with updates. He comes with his bed, toys, food supply, and complete vet history.",
+    "correctAnswer": "low",
+    "explanation": "A long-term owner with a verifiable health reason, family and vet involvement, a modest fee, desire for updates, and providing all the dog's belongings shows genuine love and responsible rehoming.",
+    "flags": ["long-term ownership", "verifiable health reason", "family and vet support", "supplies included", "wants post-adoption updates"]
+  },
+  {
+    "id": "legit-010",
+    "category": "legitimate",
+    "difficulty": "advanced",
+    "text": "Our cattery specializes in Sphynx cats. We are a TICA registered cattery, and all kittens come with a health guarantee, genetic testing results, a kitten care package, and lifetime breeder support. We require you to keep in contact and we reserve the right to take back any cat if it's not being properly cared for. Kittens are $2,500-$3,500. Waitlist is currently 6 months.",
+    "correctAnswer": "low",
+    "explanation": "Registry membership, health guarantees, genetic testing, lifetime support, take-back policies, appropriate pricing, and long waitlists are all indicators of a reputable, ethical cattery.",
+    "flags": ["TICA registered", "health guarantee", "genetic testing", "lifetime support", "take-back clause", "long waitlist"]
+  },
+  {
+    "id": "legit-011",
+    "category": "legitimate",
+    "difficulty": "advanced",
+    "text": "We're a breed-specific rescue for Greyhounds retiring from racing. Our dogs come from verified tracks and each one gets a full veterinary workup, dental cleaning, and behavioral assessment before being placed. Foster families write detailed bios for each dog. Adoption fee is $325 and includes a custom martingale collar and a training guide for retired racers.",
+    "correctAnswer": "low",
+    "explanation": "Breed-specific rescue with a clear mission, thorough vetting process, behavioral assessments, detailed foster bios, and breed-specific extras shows a deeply knowledgeable and legitimate organization.",
+    "flags": ["breed-specific rescue", "verified source", "full veterinary workup", "behavioral assessment", "foster bios", "breed-specific support"]
+  },
+  {
+    "id": "mixed-001",
+    "category": "mixed-signals",
+    "difficulty": "advanced",
+    "text": "We're a legitimate breeder with OFA health testing and our own website. However, we only accept Zelle or Venmo for deposits and we don't allow visits to our home due to liability concerns. We can meet you at a local park with the puppy and parents.",
+    "correctAnswer": "medium",
+    "explanation": "This listing has both legitimate signals (health testing, website, offering to show parents) and concerning ones (non-reversible payment only, no home visits). The park meeting is reasonable but the payment limitation warrants caution. Request PayPal Goods & Services as an alternative.",
+    "flags": ["OFA health testing", "own website", "non-reversible payment only", "no home visits", "will show parents", "park meeting offered"]
+  },
+  {
+    "id": "mixed-002",
+    "category": "mixed-signals",
+    "difficulty": "advanced",
+    "text": "Found this listing: beautiful Maine Coon kittens, $400 each. The seller has a 2-year-old Facebook page with regular cat content and some positive reviews. But they say they can only meet on weekdays between 1-3pm, and they want a $200 deposit through CashApp before scheduling the visit.",
+    "correctAnswer": "medium",
+    "explanation": "The established Facebook presence and reviews are positive, and the low price could be explained by a non-professional breeder. However, CashApp deposit before meeting and the very narrow availability window raise some concern. Try negotiating a safer payment method.",
+    "flags": ["established social media", "positive reviews", "below typical market price", "CashApp deposit", "narrow availability window"]
+  },
+  {
+    "id": "mixed-003",
+    "category": "mixed-signals",
+    "difficulty": "advanced",
+    "text": "I'm a veterinary technician rehoming my dog because I'm moving to a no-pets apartment. She's a spayed, vaccinated, 3-year-old Lab mix. I can provide complete vet records from the clinic where I work. I'm asking $300 which is unusually high for a rehoming, but she has expensive ongoing allergy medication that the fee would cover for the first few months.",
+    "correctAnswer": "low",
+    "explanation": "Despite the higher-than-typical rehoming fee, the vet tech background, verifiable workplace, transparent explanation for the fee, and complete medical records make this a legitimate rehoming with understandable pricing.",
+    "flags": ["verifiable profession", "complete vet records", "transparent fee explanation", "medical needs disclosed", "higher fee justified"]
+  },
+  {
+    "id": "mixed-004",
+    "category": "mixed-signals",
+    "difficulty": "advanced",
+    "text": "This breeder has excellent Google reviews and their puppies are AKC registered. But during our conversation, they misspelled the breed name multiple times, didn't know basic breed health information when I asked, and suggested I don't bother with pet insurance since their dogs 'never get sick.'",
+    "correctAnswer": "medium",
+    "explanation": "Good reviews and AKC registration are positives, but a breeder who can't spell their breed name or discuss breed health suggests they may be a less-than-knowledgeable operation, possibly a puppy mill with purchased reviews. The insurance comment is irresponsible. Dig deeper into the reviews.",
+    "flags": ["good online reviews", "AKC registered", "lack of breed knowledge", "misspells breed name", "discourages pet insurance", "possible purchased reviews"]
+  },
+  {
+    "id": "mixed-005",
+    "category": "mixed-signals",
+    "difficulty": "advanced",
+    "text": "This rescue has a beautiful website and claims 501(c)(3) status but their adoption process seems unusually simple -- just fill out a short form and pay the fee, no references or home visit. The adoption fee of $600 for a mixed breed seems high. They do have a physical address that checks out on Google Maps though.",
+    "correctAnswer": "medium",
+    "explanation": "A verifiable address and claimed nonprofit status are positive, but the lack of screening and high fee for a mixed breed are concerns. Legitimate rescues typically have thorough adoption processes. Verify the 501(c)(3) on the IRS website and ask about their screening procedures.",
+    "flags": ["verifiable physical address", "claimed nonprofit status", "minimal screening process", "high fee for mixed breed", "professional website"]
+  },
+  {
+    "id": "mixed-006",
+    "category": "mixed-signals",
+    "difficulty": "advanced",
+    "text": "Great Dane puppies from health-tested parents with champion pedigrees. The price of $1,200 is fair for the breed and area. The breeder is responsive and knowledgeable. However, they're asking for full payment upfront with no contract offered, and when I asked about a health guarantee they said 'we trust our breeding program but can't guarantee anything.'",
+    "correctAnswer": "medium",
+    "explanation": "The price, knowledge, and health testing are appropriate, but full upfront payment without a contract and no health guarantee are unusual for a breeder with champion lines. Responsible breeders stand behind their puppies with written guarantees.",
+    "flags": ["appropriate pricing", "knowledgeable breeder", "health-tested parents", "no contract offered", "full payment upfront", "no health guarantee"]
+  },
+  {
+    "id": "mixed-007",
+    "category": "mixed-signals",
+    "difficulty": "intermediate",
+    "text": "I'm selling my Goldendoodle puppies for $1,000 each. I have the parents on site and you can visit anytime. But I've had 4 litters this year already and have another planned. I don't do genetic testing because 'hybrid vigor takes care of that.' Cash only at pickup.",
+    "correctAnswer": "medium",
+    "explanation": "On-site visits and available parents are positive. But four litters a year is excessive, the 'hybrid vigor' claim is a myth used to avoid health testing costs, and cash-only limits your recourse. This may be a backyard breeder or small puppy mill.",
+    "flags": ["visits allowed", "parents on site", "excessive litters per year", "no genetic testing", "hybrid vigor myth", "cash only", "backyard breeder indicators"]
+  }
+]
